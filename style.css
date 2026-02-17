@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'gilory';
+}
+html,body{
+    height: 100%;
+   width: 100%;
+}
+body{
+    background-color: rgb(142, 152, 152);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    height: 480px;
+    width: 300px;
+    background-color:#ffff;
+  border: 2px solid#111;
+  overflow: hidden;
+    border-radius: 15px;
+   position: relative;
+}
+.storiyan{
+  height: 120px;
+    width: 100%;
+padding: 15px;
+ border-bottom: 3px solid rgb(109, 103, 103);
+white-space:nowrap;
+  overflow-x:auto ;
+   overflow-y:hidden ;
+    scrollbar-width: none;
+    background-color: #1a1818;
+}
+.storiyan::-webkit-scrollbar{
+    display: none;
+}
+.story{
+  height: 90px;
+    width: 90px; 
+    border-radius: 50%; 
+    border: 3px solid rgb(206, 18, 18);
+    display: inline-block;
+    overflow: hidden;
+    margin-right: 5px;
+}
+.story img{
+     height: 100% ;
+    width:100% ;
+    object-fit: cover;
+    object-position: center;
+
+}
+.fullscreen{
+   
+    height: 100%;
+    width:100% ;
+     position: absolute;
+   background-size: cover;
+background-position:center ;
+    display: none;
+    z-index: 10;
+}
+.poster{
+    height: 360px;
+    width: 100%;
+overflow: hidden;
+position:relative;
+}
+.poster img{
+
+    height: 360px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+position: relative;
+
+    
+}.poster i{
+color: white;
+    font-size: 70px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%)scale(0);
+    opacity: 0;
+    transition:  transform ease 0.4s;
+    
+}
